@@ -192,7 +192,7 @@
     /* Key Figures / Study Readiness Strip */
     .hero-metrics {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
       gap: var(--space-md);
       margin-top: var(--space-xl);
     }
@@ -441,14 +441,6 @@
       margin: var(--space-sm) 0 0;
     }
 
-    .prose {
-      max-width: 65ch;
-      color: var(--on-surface);
-    }
-    .prose p {
-      margin: 0 0 var(--space-md);
-    }
-
     /* Callout & Key Definition Boxes */
     .callout {
       background: var(--primary-container);
@@ -491,13 +483,7 @@
       margin-top: var(--space-lg);
     }
 
-    .info-card {
-      background: var(--background);
-      border: var(--card-border);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-md) var(--space-lg);
-    }
-    .info-card h3, .status-card h3 {
+    .status-card h3 {
       font-family: var(--font-headline);
       font-weight: 700;
       font-size: var(--subhead-size);
@@ -505,7 +491,7 @@
       margin: 0 0 var(--space-xs);
       color: var(--on-surface);
     }
-    .info-card p, .status-card p {
+    .status-card p {
       margin: 0;
       color: var(--on-surface-variant);
       font-size: 0.96875rem;
@@ -530,15 +516,6 @@
                   color var(--dur-micro) var(--ease-out),
                   box-shadow var(--dur-micro) var(--ease-out);
     }
-    .btn-primary {
-      background: var(--primary);
-      color: var(--on-primary);
-      border-color: var(--primary);
-    }
-    .btn-primary:hover {
-      background: var(--primary-hover);
-      border-color: var(--primary-hover);
-    }
     .btn-secondary {
       background: var(--background);
       color: var(--primary);
@@ -560,18 +537,14 @@
       color: var(--secondary);
       border-color: var(--tertiary);
     }
-    .btn:disabled {
-      opacity: 0.5;
-      cursor: not-allowed;
-    }
 
-    /* Focus rings (4.7) */
+    /* Focus rings */
     a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
       outline: 3px solid var(--focus);
       outline-offset: 2px;
     }
 
-    /* Interactive Selector Tabs / Pill Bar (used inside modules, not page-level) */
+    /* Interactive Selector Tabs / Pill Bar */
     .pill-bar {
       display: flex;
       flex-wrap: wrap;
@@ -704,7 +677,7 @@
       opacity: 0.86;
     }
 
-    /* Tables (Vitals spec) */
+    /* Tables */
     .table-wrap {
       overflow-x: auto;
       background: var(--background);
@@ -785,88 +758,13 @@
       display: block;
     }
 
-    /* Knowledge Check & Scenario Exercises */
-    .quiz-card {
-      background: var(--background);
-      border: var(--card-border);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-lg);
-      margin-bottom: var(--space-md);
-    }
-    .quiz-question {
-      font-family: var(--font-headline);
-      font-weight: 700;
-      font-size: 1.0625rem;
-      color: var(--on-surface);
-      margin: 0 0 var(--space-md);
-    }
-    .option-list {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-sm);
-    }
-    .option-btn {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-sm);
-      width: 100%;
-      min-height: 44px;
-      text-align: left;
-      padding: var(--space-sm) var(--space-md);
-      background: var(--surface-container-low);
-      border: 1px solid var(--outline-variant);
-      border-radius: var(--rounded);
-      color: var(--on-surface);
-      font-size: 0.95rem;
-      line-height: 1.6;
-      cursor: pointer;
-      transition: background-color var(--dur-micro) var(--ease-out),
-                  border-color var(--dur-micro) var(--ease-out);
-    }
-    .option-btn:hover {
-      background: var(--surface-container);
-      border-color: var(--primary);
-    }
-    .option-btn.is-correct {
-      background: var(--ok-tint);
-      border-color: var(--tertiary);
-      color: var(--secondary);
-      font-weight: 600;
-    }
-    .option-btn.is-wrong {
-      background: var(--alert-tint);
-      border-color: var(--error);
-      color: var(--error);
-    }
-
-    .feedback-box {
-      margin-top: var(--space-md);
-      padding: var(--space-md);
-      border-radius: var(--rounded);
-      border-left: var(--status-bar-width) solid var(--primary);
-      background: var(--surface-container-low);
-      font-size: 0.9375rem;
-      display: none;
-    }
-    .feedback-box.is-visible { display: block; }
-    .feedback-box.is-ok {
-      border-left-color: var(--tertiary);
-      background: var(--ok-tint);
-      color: var(--secondary);
-    }
-    .feedback-box.is-alert {
-      border-left-color: var(--error);
-      background: var(--alert-tint);
-      color: var(--on-surface);
-    }
-
     /* Inline Accordion (Secondary Details) */
     details.inline-details {
       background: var(--surface-container-low);
       border: var(--card-border);
       border-radius: var(--rounded-lg);
       padding: var(--space-sm) var(--space-md);
-      margin-top: var(--space-md);
+      margin-top: var(--space-lg);
     }
     details.inline-details summary {
       cursor: pointer;
@@ -883,7 +781,7 @@
       padding-bottom: var(--space-xs);
     }
 
-    /* Slider / Input with explicit label above */
+    /* Slider / Input */
     .control-group {
       display: flex;
       flex-direction: column;
@@ -904,7 +802,7 @@
     }
 
     .footer-source {
-      margin-top: var(--space-2xl);
+      margin-top: var(--space-xl);
       padding-top: var(--space-lg);
       border-top: 1px solid var(--outline-variant);
       color: var(--on-surface-variant);
@@ -965,7 +863,7 @@
       </span>
       <span class="chip" data-status="ok">
         <i class="ph ph-book-open" aria-hidden="true"></i>
-        သင်ခန်းစာအပိုင်း ၇ ခု · လက်တွေ့လေ့ကျင့်ခန်း ၁၂ ခု
+        သင်ခန်းစာအပိုင်း ၆ ခု · အလေ့အကျင့်ကောင်း ၁၀ ချက်
       </span>
     </div>
 
@@ -978,7 +876,7 @@
     <div class="hero-metrics">
       <div class="status-card" data-status="info">
         <span class="metric-label">သင်ခန်းစာ ပြီးစီးမှု</span>
-        <div class="metric-value" id="stat-modules">0 / 7</div>
+        <div class="metric-value" id="stat-modules">0 / 6</div>
         <div class="metric-caption" id="stat-modules-cap">သင်ခန်းစာတိုင်းတွင် “ပြီးစီးကြောင်း မှတ်သားမည်” ကို နှိပ်ပါ</div>
       </div>
 
@@ -987,21 +885,9 @@
         <div class="metric-value" id="stat-habits">0 / 10</div>
         <div class="metric-caption" id="stat-habits-cap">နေ့စဉ် လိုက်နာဆောင်ရွက်မှု စစ်ဆေးရန်</div>
       </div>
-
-      <div class="status-card" data-status="warn">
-        <span class="metric-label">အသိပညာ စစ်ဆေးမှု (Quiz)</span>
-        <div class="metric-value" id="stat-quiz">0 / 8</div>
-        <div class="metric-caption" id="stat-quiz-cap">မေးခွန်း ၈ ခုလုံး ဖြေဆိုစစ်ဆေးပါ</div>
-      </div>
-
-      <div class="status-card" data-status="info">
-        <span class="metric-label">ဖြစ်ရပ်အခြေပြု လေ့ကျင့်ခန်း</span>
-        <div class="metric-value" id="stat-scenarios">0 / 4</div>
-        <div class="metric-caption" id="stat-scenarios-cap">ဆေးရုံ/ဆေးခန်း လက်တွေ့ဖြစ်ရပ် ၄ ခု</div>
-      </div>
     </div>
 
-    <!-- Target Reference-Range Band (Vitals treatment) -->
+    <!-- Target Reference-Range Band -->
     <div class="readiness-band-wrap" aria-live="polite">
       <div class="readiness-band-head">
         <div>
@@ -1026,7 +912,6 @@
       <a class="mobile-nav-pill" href="#sec-4" data-nav="sec-4">၄။ Phishing နှင့် MitM</a>
       <a class="mobile-nav-pill" href="#sec-5" data-nav="sec-5">၅။ CIA Triad</a>
       <a class="mobile-nav-pill" href="#sec-6" data-nav="sec-6">၆။ အလေ့အကျင့် ၁၀ ချက်</a>
-      <a class="mobile-nav-pill" href="#sec-7" data-nav="sec-7">၇။ စစ်ဆေးမှုနှင့် လေ့ကျင့်ခန်း</a>
     </div>
   </nav>
 
@@ -1075,12 +960,6 @@
             <a class="nav-link" href="#sec-6" data-nav="sec-6">
               <span>၆။ အကောင်းဆုံး အလေ့အကျင့် ၁၀ ချက်</span>
               <span class="nav-badge" id="badge-sec-6">မဖတ်ရသေး</span>
-            </a>
-          </li>
-          <li>
-            <a class="nav-link" href="#sec-7" data-nav="sec-7">
-              <span>၇။ အသိပညာစစ်ဆေးမှုနှင့် လေ့ကျင့်ခန်း</span>
-              <span class="nav-badge" id="badge-sec-7">မဖတ်ရသေး</span>
             </a>
           </li>
         </ul>
@@ -1592,7 +1471,7 @@
           <!-- CIA Tradeoff Interactive Control -->
           <div class="control-group" style="padding-top: var(--space-md); border-top: 1px solid var(--outline-variant);">
             <label class="control-label" for="cia-balance-slider">
-              CIA ချိန်ညှိမှု စမ်းသပ်ချက် — Confidentiality (လုံခြုံရေးတင်းကြပ်မှု) အဆင့်: <span id="cia-balance-label">သင့်တင့်မျှတ (50%)</span>
+              CIA ချိန်ညှိမှု စမ်းသပ်ချက် — Confidentiality (လုံခြုံရေးတင်းကြပ်မှု) အဆင့်: <span id="cia-balance-label">သင့်တင့်မျှတ (Balanced Triad)</span>
             </label>
             <input type="range" id="cia-balance-slider" min="1" max="3" step="1" value="2" oninput="updateCiaBalance(this.value)">
             <p class="metric-caption" id="cia-balance-note">
@@ -1623,49 +1502,6 @@
         <div class="checklist-grid" id="habits-container">
           <!-- Populated cleanly via JS -->
         </div>
-      </section>
-
-      <!-- ================================================================
-           SECTION 7: Knowledge Check (Quiz) & Scenario-Based Exercises
-           ================================================================ -->
-      <section class="study-section" id="sec-7">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">သင်ခန်းစာ ၇ · လက်တွေ့ စစ်ဆေးခြင်း</span>
-            <h2 class="section-title">အသိပညာ စစ်ဆေးမှု (Quiz) နှင့် ဖြစ်ရပ်အခြေပြု လုံခြုံရေး လေ့ကျင့်ခန်းများ</h2>
-            <p class="section-lede">
-              သင်တန်းစာအုပ်ပါ အချက်အလက်များကို မည်မျှနားလည်သဘောပေါက်ကြောင်း မေးခွန်း ၈ ခုနှင့် ဆေးရုံ/ဆေးခန်း လက်တွေ့ဖြစ်ရပ် ၄ ခုတို့ဖြင့် စစ်ဆေးပါ။
-            </p>
-          </div>
-          <button type="button" class="btn btn-secondary" id="done-btn-sec-7" onclick="toggleModuleDone('sec-7')">
-            <i class="ph ph-check-circle" aria-hidden="true"></i>
-            ပြီးစီးကြောင်း မှတ်သားမည်
-          </button>
-        </div>
-
-        <!-- Part A: 8-Question Knowledge Check -->
-        <div class="panel">
-          <div class="section-header" style="margin-bottom: var(--space-md);">
-            <div>
-              <h3>အပိုင်း (က) — အသိပညာ စစ်ဆေးမှု မေးခွန်း ၈ ခု</h3>
-              <p class="metric-caption">အဖြေတစ်ခု ရွေးချယ်လိုက်သည်နှင့် မှန်/မှားနှင့် အကြောင်းရင်းကို ချက်ချင်း ရှင်းပြပေးပါမည်။</p>
-            </div>
-            <span class="chip" id="quiz-score-chip" data-status="info">ရမှတ်: 0 / 8</span>
-          </div>
-          <div id="quiz-container"></div>
-        </div>
-
-        <!-- Part B: 4 Scenario-Based Security Exercises -->
-        <div class="panel">
-          <div class="section-header" style="margin-bottom: var(--space-md);">
-            <div>
-              <h3>အပိုင်း (ခ) — ဖြစ်ရပ်အခြေပြု လုံခြုံရေး လေ့ကျင့်ခန်း ၄ ခု (Scenario Exercises)</h3>
-              <p class="metric-caption">ဆေးရုံ/ဆေးခန်း လုပ်ငန်းခွင်တွင် ကြုံတွေ့ရနိုင်သည့် အခြေအနေများအတွက် အမှန်ကန်ဆုံး တုံ့ပြန်ဆောင်ရွက်ချက်ကို ရွေးချယ်ပါ။</p>
-            </div>
-            <span class="chip" id="scenario-score-chip" data-status="info">ဖြေရှင်းပြီး: 0 / 4</span>
-          </div>
-          <div id="scenario-container"></div>
-        </div>
 
         <details class="inline-details">
           <summary>
@@ -1686,10 +1522,9 @@
   </div>
 </div>
 
-<api-shim></api-shim>
 <script>
 // =========================================================================
-// Grounded Course Data (All strings in backtick literals for safe escaping)
+// Grounded Course Data
 // =========================================================================
 
 const PILLARS = [
@@ -1945,184 +1780,40 @@ const HABITS = [
   }
 ];
 
-const QUIZ_QUESTIONS = [
-  {
-    q: `၁။ အသုံးပြုသူက ဖိုင်ကို ဖွင့်စရာမလိုဘဲ Network အတွင်းရှိ Update မလုပ်ထားသော စက်များသို့ အလိုအလျောက် ကူးစက်ပြီး အင်တာနက်လိုင်း ကျပ်စေသည့် (Bandwidth Consuming) Malware အမျိုးအစားမှာ အဘယ်နည်း။`,
-    options: [
-      `Computer Virus`,
-      `Computer Worm`,
-      `Trojan Horse`,
-      `Spyware`
-    ],
-    answer: 1,
-    explain: `မှန်ပါသည်။ Worm သည် Virus ကဲ့သို့ မှီခိုစရာ ဖိုင်/ပရိုဂရမ် မလိုဘဲ Network ပေါ်ရှိ Security Holes များမှတဆင့် အလိုအလျောက် ကူးစက်ပြီး အင်တာနက်လိုင်းကို ကျပ်စေပါသည်။`
-  },
-  {
-    q: `၂။ Ransomware တိုက်ခိုက်ခံရခြင်းမှ ကာကွယ်ရန်နှင့် ငွေညှစ်ခံရခြင်းမှ လွတ်မြောက်ရန် အရေးကြီးဆုံးနှင့် တစ်ခုတည်းသော ထိရောက်သည့် နည်းလမ်းမှာ အဘယ်နည်း။`,
-    options: [
-      `Hacker တောင်းသည့် Bitcoin ငွေကို ၂၄ နာရီအတွင်း ချက်ချင်းပေးချေခြင်း`,
-      `External Hard Drive သို့မဟုတ် Cloud Storage တွင် ပုံမှန် Backup ယူထားခြင်း`,
-      `ဖိုင်နာမည်မှ .locked ကို လက်ဖြင့် ပြန်ဖျက်ခြင်း`,
-      `Public Wi-Fi သို့ ပြောင်းလဲချိတ်ဆက်ခြင်း`
-    ],
-    answer: 1,
-    explain: `မှန်ပါသည်။ ပုံမှန် Backup ထားရှိခြင်းကသာ Format ချပြီး ဒေတာပြန်ထည့်နိုင်သဖြင့် Hacker ထံ ငွေပေးစရာမလိုဘဲ လွတ်မြောက်နိုင်မည်။ ငွေပေးသော်လည်း ဖိုင်ပြန်ရမည်ဟု အာမခံချက်မရှိပါ။`
-  },
-  {
-    q: `၃။ လူနာတစ်ဦး၏ ဆေးစစ်ချက်မှတ်တမ်းကို ခွင့်ပြုချက်မရှိသူတစ်ဦးက ကြားမှ ဝင်ရောက်ပြင်ဆင် ပြောင်းလဲနိုင်နေပါက CIA Triad ၏ မည်သည့်အချက် ကျိုးပေါက်နေသနည်း။`,
-    options: [
-      `Confidentiality (လျှို့ဝှက်ထားနိုင်မှု)`,
-      `Integrity (မှန်ကန်တိကျမှု)`,
-      `Availability (အမြဲရရှိနိုင်မှု)`,
-      `Authentication (အတည်ပြုမှု)`
-    ],
-    answer: 1,
-    explain: `မှန်ပါသည်။ ဒေတာကို ခွင့်ပြုချက်မရှိဘဲ ပြုပြင်ပြောင်းလဲ၍ ရနေပါက Integrity (မှန်ကန်တိကျမှု) ကျိုးပေါက်နေခြင်း ဖြစ်သည်။`
-  },
-  {
-    q: `၄။ DDoS တိုက်ခိုက်မှုကြောင့် ဆေးရုံ၏ EMR Server များ ရပ်ဆိုင်းသွားပြီး ကျန်းမာရေးဝန်ဆောင်မှုများ မပေးအပ်နိုင်တော့ပါက မည်သည့် CIA စည်းမျဉ်း ထိခိုက်သွားသနည်း။`,
-    options: [
-      `Availability (လိုချင်သည့်အချိန် အမြဲရရှိနိုင်မှု)`,
-      `Confidentiality (လျှို့ဝှက်ထားနိုင်မှု)`,
-      `Integrity (မှန်ကန်တိကျမှု)`,
-      `Encryption (ဝှက်စာပြောင်းလဲမှု)`
-    ],
-    answer: 0,
-    explain: `မှန်ပါသည်။ လိုအပ်သည့်အချိန်တွင် စနစ်နှင့် ဒေတာကို အသုံးမပြုနိုင်တော့ခြင်းသည် Availability ထိခိုက်ခြင်း ဖြစ်သည်။`
-  },
-  {
-    q: `၅။ ကော်ဖီဆိုင်နှင့် လေဆိပ်များတွင် “Coffee Shop Free WiFi” အမည်ဖြင့် Wi-Fi အတုလွှင့်ထားပြီး ဒေတာများကို ကြားဖြတ်ခိုးယူသည့် တိုက်ခိုက်မှုကို မည်သို့ခေါ်သနည်း။`,
-    options: [
-      `Keylogger Attack`,
-      `Evil Twin Attack (Man-In-The-Middle)`,
-      `Worm Replication`,
-      `DoS Attack`
-    ],
-    answer: 1,
-    explain: `မှန်ပါသည်။ Wi-Fi အတုလွှင့်၍ ကြားဖြတ် (Interception)၊ ဖော်ကောင်လုပ် (Decryption)၊ လမ်းကြောင်းလွှဲ (Manipulation) ပြုလုပ်ခြင်းကို MitM (Evil Twin Attack) ဟုခေါ်သည်။`
-  },
-  {
-    q: `၆။ ခိုင်မာသော Password တစ်ခု သတ်မှတ်ရာတွင် သင်တန်းစာအုပ်အရ အနည်းဆုံး စာလုံးအရေအတွက် မည်မျှ အသုံးပြုသင့်သနည်း။`,
-    options: [
-      `၄ လုံးမှ ၆ လုံး`,
-      `၆ လုံးမှ ၈ လုံး`,
-      `၁၂ လုံးမှ ၁၆ လုံး (စာလုံးအကြီး/အသေး၊ ဂဏန်း၊ သင်္ကေတ ရောစပ်)`,
-      `မိမိမွေးသက္ကရာဇ်နှင့် နာမည် ၈ လုံး`
-    ],
-    answer: 2,
-    explain: `မှန်ပါသည်။ အနည်းဆုံး ၁၂–၁၆ လုံး (12–16 characters) ကို စာလုံးအကြီး၊ အသေး၊ ဂဏန်းနှင့် အထူးသင်္ကေတများ ရောစပ်၍ အကောင့်တစ်ခုလျှင် တစ်မျိုးစီ သုံးရမည်။`
-  },
-  {
-    q: `၇။ “Free Game” သို့မဟုတ် “Software Crack File” ကဲ့သို့ အန္တရာယ်မရှိဟန်ဆောင်ကာ သုံးစွဲသူကိုယ်တိုင် Install လုပ်မိအောင် လှည့်စားပြီး Backdoor ဖောက်ပေးသည့် Malware မှာ အဘယ်နည်း။`,
-    options: [
-      `Trojan`,
-      `Ransomware`,
-      `DDoS`,
-      `OSINT`
-    ],
-    answer: 0,
-    explain: `မှန်ပါသည်။ Trojan သည် ဂရိပုံပြင် Trojan Horse ကဲ့သို့ ဆော့ဝဲအစစ်ဟန်ဆောင်၍ သုံးစွဲသူကိုယ်တိုင် ထည့်သွင်းမိစေရန် လှည့်စားသော Malware ဖြစ်သည်။`
-  },
-  {
-    q: `၈။ အောက်ပါတို့အနက် ဆေးဘက်ဆိုင်ရာနှင့် ပုဂ္ဂိုလ်ရေး အချက်အလက် ကာကွယ်မှု ဥပဒေများနှင့် ၎င်းတို့၏ ဒေသ တွဲဖက်မှု မှန်ကန်သည်မှာ အဘယ်နည်း။`,
-    options: [
-      `HIPAA – EU, GDPR – Thailand, PDPA – USA`,
-      `HIPAA – USA, GDPR – EU, PDPA – Thailand`,
-      `HIPAA – Thailand, GDPR – USA, PDPA – EU`,
-      `GDPR – USA, PDPA – UK, HIPAA – Japan`
-    ],
-    answer: 1,
-    explain: `မှန်ပါသည်။ HIPAA သည် USA, GDPR သည် EU နှင့် PDPA (Personal Data Protection Act) သည် Thailand တို့၏ အချက်အလက်ကာကွယ်ရေး ဥပဒေများ ဖြစ်ကြသည်။`
-  }
-];
-
-const SCENARIOS = [
-  {
-    title: `ဖြစ်ရပ် ၁ — IT ဌာနနှင့် ဘဏ်ဟန်ဆောင် Email / ဖုန်းခေါ်ဆိုမှု`,
-    context: `ဆေးခန်းအလုပ်များနေချိန်တွင် သင့်ထံသို့ “သင့်ဆေးရုံ Email အကောင့်ကို Verify မလုပ်ပါက ၂၄ နာရီအတွင်း ပိတ်သိမ်းမည်” ဟူသော Link ပါ Email တစ်စောင် ဝင်လာသည်။ တစ်ပြိုင်နက်တည်း ဆရာဝန်တစ်ဦးဟု ဆိုသူက ဖုန်းဆက်၍ လူနာ၏ ဆေးကုသမှုမှတ်တမ်းနှင့် သင့် Login Password ကို အရေးတကြီး မေးမြန်းနေသည်။`,
-    choices: [
-      `အလုပ်ပျက်မည်စိုးသဖြင့် Link ကို ချက်ချင်းနှိပ်၍ Password ရိုက်ထည့်ပေးပြီး ဖုန်းထဲမှတဆင့် လူနာမှတ်တမ်းကို ပြောပြလိုက်မည်။`,
-      `Link ကို လုံးဝမနှိပ်ဘဲ ပေးပို့သူ (Sender) ကို စစ်ဆေးမည်။ Login အချက်အလက်နှင့် လူနာမှတ်တမ်းကို ဖုန်း/Email မှ လုံးဝမပေးဘဲ IT ဌာနနှင့် သက်ဆိုင်ရာ ဆရာဝန်ထံ တရားဝင်လမ်းကြောင်းမှ ပြန်လည်အတည်ပြု စစ်ဆေးမည်။`,
-      `Password ကိုသာ မပေးဘဲ Link ကိုတော့ ဖွင့်ကြည့်လိုက်မည်။`
-    ],
-    best: 1,
-    explain: `အကောင်းဆုံး ဆုံးဖြတ်ချက် ဖြစ်ပါသည်။ ၎င်းသည် Phishing နှင့် Social Engineering (IT ဝန်ထမ်း/ဆရာဝန်ဟန်ဆောင်မေးမြန်းခြင်း) တိုက်ခိုက်မှု ဖြစ်သည်။ မည်သည့်အခါမျှ Email/Phone မှ Password မပေးရဘဲ IT ဌာနထံ အတည်ပြုရမည်။`
-  },
-  {
-    title: `ဖြစ်ရပ် ၂ — Crack ဆော့ဝဲနှင့် လူနာမှတ်တမ်းစက် USB ပြဿနာ`,
-    context: `ဆေးခန်းရှိ ကွန်ပျူတာတွင် PDF ပြင်သည့် ဆော့ဝဲတစ်ခု လိုအပ်နေရာ လုပ်ဖော်ကိုင်ဖက်တစ်ဦးက အခမဲ့သုံးနိုင်ရန် “Software Crack File” ဒေါင်းလုပ်ဆွဲရန်နှင့် ဧည့်ခန်းတွင် ကောက်ရထားသော USB Stick ထဲမှ ဖိုင်များကို ဖွင့်ကြည့်ရန် အကြံပြုနေသည်။`,
-    choices: [
-      `ပိုက်ဆံသက်သာစေရန် Crack ဖိုင်ကို ဒေါင်းလုပ်ဆွဲပြီး USB Stick ကိုပါ ထိုးကြည့်လိုက်မည်။`,
-      `Crack ဖိုင်များနှင့် အမည်မသိ USB Stick များသည် Trojan, Virus နှင့် Ransomware များ အများဆုံးဝင်ရာ လမ်းကြောင်းဖြစ်သောကြောင့် လုံးဝ ရှောင်ကြဉ်ပြီး IT ဌာန ခွင့်ပြုထားသည့် တရားဝင် ဆော့ဝဲကိုသာ တောင်းခံမည်။`,
-      `USB Stick ကို ကိုယ်ပိုင်ဖုန်းနှင့် ချိတ်ကြည့်ပြီးမှ ဆေးခန်းစက်တွင် သုံးမည်။`
-    ],
-    best: 1,
-    explain: `မှန်ကန်ပါသည်။ Cracked Software သည် Trojan နှင့် Ransomware ဝင်ရောက်သည့် အဓိကလမ်းကြောင်း ဖြစ်ပြီး USB drives များမှလည်း Virus ကူးစက်တတ်သဖြင့် အတတ်နိုင်ဆုံး ရှောင်ကြဉ်ရမည်။`
-  },
-  {
-    title: `ဖြစ်ရပ် ၃ — ကော်ဖီဆိုင် Free Public Wi-Fi မှ EMR လူနာမှတ်တမ်း ဝင်ကြည့်ခြင်း`,
-    context: `ဆေးရုံပြင်ပ ကော်ဖီဆိုင်တစ်ခုတွင် ရှိနေစဉ် အရေးကြီးလူနာတစ်ဦး၏ ဆေးကုသမှုမှတ်တမ်း (EMR) နှင့် ဆေးရုံ Email ကို စစ်ဆေးရန် လိုအပ်လာသည်။ Wi-Fi စာရင်းတွင် စကားဝှက်မလိုသော “Coffee Shop Free WiFi” ကို တွေ့ရသည်။`,
-    choices: [
-      `အမြန်ပြီးစီးရန် “Coffee Shop Free WiFi” နှင့် ချိတ်ဆက်၍ EMR စနစ်ထဲသို့ ဝင်ကြည့်လိုက်မည်။`,
-      `Free Public Wi-Fi သည် MitM (Evil Twin Attack) အဖြစ်အများဆုံး နေရာဖြစ်သောကြောင့် လုံးဝ မချိတ်ဆက်ဘဲ ကိုယ်ပိုင် Mobile Data ကိုသုံးကာ VPN ခံ၍ “https://” လိပ်စာ စစ်ဆေးပြီးမှသာ ဝင်ရောက်မည်။`,
-      `Wi-Fi ချိတ်ဆက်ပြီး Browser ကို Incognito Mode ဖွင့်သုံးလိုက်လျှင် လုံခြုံပြီ။`
-    ],
-    best: 1,
-    explain: `မှန်ကန်ပါသည်။ Incognito Mode သည် MitM (Evil Twin) ကြားဖြတ်ခိုးယူမှုကို မကာကွယ်နိုင်ပါ။ အရေးကြီးဆေးဘက်ဒေတာများအတွက် Public Wi-Fi ရှောင်၍ Mobile Data + VPN + HTTPS ကိုသာ သုံးရမည်။`
-  },
-  {
-    title: `ဖြစ်ရပ် ၄ — စက်မှခေတ္တထခွာခြင်းနှင့် မူမမှန်သည့် စက်နှေးကွေးမှု`,
-    context: `EMR စနစ်ဖွင့်ထားသော ကွန်ပျူတာမှ ခေတ္တထခွာရန် လိုအပ်နေပြီး တစ်ချိန်တည်းတွင် စက်ပေါ်၌ မမျှော်လင့်ထားသော Pop-up များ ပေါ်လာကာ ကွန်ယက်အင်တာနက်မှာလည်း ပုံမှန်ထက် အလွန်နှေးကွေးနေသည်ကို သတိထားမိသည်။`,
-    choices: [
-      `ခဏလေးဖြစ်၍ စက်ကို Unlock အတိုင်း ထားခဲ့ပြီး နောက်မှ ပြန်လာကြည့်မည်။`,
-      `စက်ကို Lock ချ (Windows: Win + L / Mac: Cmd + Ctrl + Q) ထားခဲ့မည်။ ထို့အပြင် Pop-up နှင့် ကွန်ယက်နှေးကွေးမှုသည် Malware/Worm လက္ခဏာ ဖြစ်နိုင်သဖြင့် IT ဌာနသို့ ချက်ချင်း သတင်းပို့မည် (လူနာဒေတာကို ကိုယ်ပိုင်စက်ထဲ မကူးယူပါ)။`,
-      `လူနာဒေတာများကို မိမိ၏ ကိုယ်ပိုင်ဖုန်းထဲ ကူးသိမ်းထားပြီး စက်ကို ပိတ်ပစ်လိုက်မည်။`
-    ],
-    best: 1,
-    explain: `အလွန်မှန်ကန်ပါသည်။ စက်မှခွာတိုင်း Win+L / Cmd+Ctrl+Q ဖြင့် Lock ချရမည်ဖြစ်သလို မူမမှန်သည့် Pop-up နှင့် နှေးကွေးမှုများကို IT ဌာနထံ ချက်ချင်းသတင်းပို့မှသာ ပိုမိုပျံ့နှံ့ပျက်စီးမှုကို တားဆီးနိုင်မည်။ ကိုယ်ပိုင်စက်ထဲတွင် လူနာဒေတာ လုံးဝ မသိမ်းရပါ။`
-  }
-];
-
 // =========================================================================
-// Application State & Persistence via notebookAppApi
+// Application State & Browser localStorage Persistence
 // =========================================================================
+
+const STORAGE_KEY = 'cyber_awareness_study_state_v1';
 
 let appState = {
-  completedModules: [],   // e.g. ['sec-1', 'sec-2']
-  checkedHabits: [],      // e.g. [1, 2, 5]
-  quizAnswers: {},        // { 0: 1, 1: 1, ... }
-  scenarioAnswers: {}     // { 0: 1, ... }
+  completedModules: [],
+  checkedHabits: []
 };
 
 function sanitizeState(raw) {
   const safe = {
     completedModules: [],
-    checkedHabits: [],
-    quizAnswers: {},
-    scenarioAnswers: {}
+    checkedHabits: []
   };
   if (!raw || typeof raw !== 'object') return safe;
   if (Array.isArray(raw.completedModules)) safe.completedModules = raw.completedModules.slice(0, 10);
   if (Array.isArray(raw.checkedHabits)) safe.checkedHabits = raw.checkedHabits.slice(0, 15);
-  if (raw.quizAnswers && typeof raw.quizAnswers === 'object') safe.quizAnswers = raw.quizAnswers;
-  if (raw.scenarioAnswers && typeof raw.scenarioAnswers === 'object') safe.scenarioAnswers = raw.scenarioAnswers;
   return safe;
 }
 
-async function persistState() {
+function persistState() {
   const noteEl = document.getElementById('save-status-note');
   try {
-    if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
-      await window.notebookAppApi.setAppState(appState);
-      if (noteEl) noteEl.textContent = `မှတ်တမ်းများကို သိမ်းဆည်းပြီးပါပြီ။`;
-    }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+    if (noteEl) noteEl.textContent = `မှတ်တမ်းများကို သိမ်းဆည်းပြီးပါပြီ။`;
   } catch (err) {
     if (noteEl) noteEl.textContent = `ယာယီမှတ်တမ်းဖြင့် ဆက်လက်လေ့လာနေပါသည်။`;
   }
 }
 
 // =========================================================================
-// Interactive Section Controls (Hoisted function declarations)
+// Interactive Section Controls
 // =========================================================================
 
 function selectPillar(index, btn) {
@@ -2331,7 +2022,7 @@ function updateCiaBalance(val) {
   }
 }
 
-async function toggleModuleDone(secId) {
+function toggleModuleDone(secId) {
   const idx = appState.completedModules.indexOf(secId);
   if (idx === -1) {
     appState.completedModules.push(secId);
@@ -2339,10 +2030,10 @@ async function toggleModuleDone(secId) {
     appState.completedModules.splice(idx, 1);
   }
   updateAllMetrics();
-  await persistState();
+  persistState();
 }
 
-async function toggleHabit(id) {
+function toggleHabit(id) {
   const idx = appState.checkedHabits.indexOf(id);
   if (idx === -1) {
     appState.checkedHabits.push(id);
@@ -2351,24 +2042,10 @@ async function toggleHabit(id) {
   }
   renderHabits();
   updateAllMetrics();
-  await persistState();
+  persistState();
 }
 
-async function answerQuiz(qIdx, optIdx) {
-  appState.quizAnswers[qIdx] = optIdx;
-  renderQuiz();
-  updateAllMetrics();
-  await persistState();
-}
-
-async function answerScenario(sIdx, optIdx) {
-  appState.scenarioAnswers[sIdx] = optIdx;
-  renderScenarios();
-  updateAllMetrics();
-  await persistState();
-}
-
-async function handleResetProgress(btn) {
+function handleResetProgress(btn) {
   if (!btn) return;
   if (btn.dataset.armed !== 'true') {
     btn.dataset.armed = 'true';
@@ -2380,15 +2057,11 @@ async function handleResetProgress(btn) {
 
   appState = {
     completedModules: [],
-    checkedHabits: [],
-    quizAnswers: {},
-    scenarioAnswers: {}
+    checkedHabits: []
   };
   renderHabits();
-  renderQuiz();
-  renderScenarios();
   updateAllMetrics();
-  await persistState();
+  persistState();
 }
 
 // =========================================================================
@@ -2412,91 +2085,18 @@ function renderHabits() {
   }).join('');
 }
 
-function renderQuiz() {
-  const container = document.getElementById('quiz-container');
-  if (!container) return;
-  container.innerHTML = QUIZ_QUESTIONS.map((q, qIdx) => {
-    const selected = appState.quizAnswers[qIdx];
-    const hasAnswered = selected !== undefined && selected !== null;
-    const isCorrect = Number(selected) === q.answer;
-
-    const optionsHtml = q.options.map((opt, oIdx) => {
-      let cls = 'option-btn';
-      if (hasAnswered) {
-        if (oIdx === q.answer) cls += ' is-correct';
-        else if (oIdx === Number(selected)) cls += ' is-wrong';
-      }
-      return `
-        <button type="button" class="${cls}" onclick="answerQuiz(${qIdx}, ${oIdx})">
-          <span>${opt}</span>
-        </button>
-      `;
-    }).join('');
-
-    const fbClass = hasAnswered ? (isCorrect ? 'feedback-box is-visible is-ok' : 'feedback-box is-visible is-alert') : 'feedback-box';
-    const fbLead = isCorrect ? `မှန်ကန်ပါသည် — ` : `ပြန်လည်စစ်ဆေးပါ — `;
-
-    return `
-      <div class="quiz-card">
-        <p class="quiz-question">${q.q}</p>
-        <div class="option-list">${optionsHtml}</div>
-        <div class="${fbClass}">
-          <strong>${hasAnswered ? fbLead : ''}</strong>${hasAnswered ? q.explain : ''}
-        </div>
-      </div>
-    `;
-  }).join('');
-}
-
-function renderScenarios() {
-  const container = document.getElementById('scenario-container');
-  if (!container) return;
-  container.innerHTML = SCENARIOS.map((s, sIdx) => {
-    const selected = appState.scenarioAnswers[sIdx];
-    const hasAnswered = selected !== undefined && selected !== null;
-    const isCorrect = Number(selected) === s.best;
-
-    const choicesHtml = s.choices.map((ch, cIdx) => {
-      let cls = 'option-btn';
-      if (hasAnswered) {
-        if (cIdx === s.best) cls += ' is-correct';
-        else if (cIdx === Number(selected)) cls += ' is-wrong';
-      }
-      return `
-        <button type="button" class="${cls}" onclick="answerScenario(${sIdx}, ${cIdx})">
-          <span>${ch}</span>
-        </button>
-      `;
-    }).join('');
-
-    const fbClass = hasAnswered ? (isCorrect ? 'feedback-box is-visible is-ok' : 'feedback-box is-visible is-alert') : 'feedback-box';
-    const fbLead = isCorrect ? `အမှန်ကန်ဆုံး တုံ့ပြန်ချက် ဖြစ်ပါသည် — ` : `အန္တရာယ်ရှိနိုင်သော ရွေးချယ်မှု ဖြစ်ပါသည် — `;
-
-    return `
-      <div class="quiz-card">
-        <span class="chip" data-status="info" style="margin-bottom: var(--space-sm);">${s.title}</span>
-        <p class="quiz-question" style="font-weight: 500; font-family: var(--font-body);">${s.context}</p>
-        <div class="option-list">${choicesHtml}</div>
-        <div class="${fbClass}">
-          <strong>${hasAnswered ? fbLead : ''}</strong>${hasAnswered ? s.explain : ''}
-        </div>
-      </div>
-    `;
-  }).join('');
-}
-
 function updateAllMetrics() {
-  // Modules
+  // Modules (Total 6)
   const modCount = appState.completedModules.length;
   const modEl = document.getElementById('stat-modules');
   const modCap = document.getElementById('stat-modules-cap');
-  if (modEl) modEl.textContent = `${modCount} / 7`;
+  if (modEl) modEl.textContent = `${modCount} / 6`;
   if (modCap) {
-    modCap.textContent = modCount === 7 ? `သင်ခန်းစာ ၇ ခုလုံး လေ့လာပြီးပါပြီ` : `သင်ခန်းစာတိုင်းတွင် “ပြီးစီးကြောင်း မှတ်သားမည်” ကို နှိပ်ပါ`;
-    modCap.classList.toggle('is-ok', modCount === 7);
+    modCap.textContent = modCount === 6 ? `သင်ခန်းစာ ၆ ခုလုံး လေ့လာပြီးပါပြီ` : `သင်ခန်းစာတိုင်းတွင် “ပြီးစီးကြောင်း မှတ်သားမည်” ကို နှိပ်ပါ`;
+    modCap.classList.toggle('is-ok', modCount === 6);
   }
 
-  for (let i = 1; i <= 7; i++) {
+  for (let i = 1; i <= 6; i++) {
     const id = `sec-${i}`;
     const done = appState.completedModules.includes(id);
     const btn = document.getElementById(`done-btn-${id}`);
@@ -2512,7 +2112,7 @@ function updateAllMetrics() {
     if (navLink) navLink.classList.toggle('is-done', done);
   }
 
-  // Habits
+  // Habits (Total 10)
   const habitCount = appState.checkedHabits.length;
   const habitEl = document.getElementById('stat-habits');
   const habitCap = document.getElementById('stat-habits-cap');
@@ -2522,35 +2122,9 @@ function updateAllMetrics() {
     habitCap.classList.toggle('is-ok', habitCount === 10);
   }
 
-  // Quiz
-  let quizCorrect = 0;
-  QUIZ_QUESTIONS.forEach((q, idx) => {
-    if (Number(appState.quizAnswers[idx]) === q.answer) quizCorrect++;
-  });
-  const quizEl = document.getElementById('stat-quiz');
-  const quizChip = document.getElementById('quiz-score-chip');
-  if (quizEl) quizEl.textContent = `${quizCorrect} / 8`;
-  if (quizChip) {
-    quizChip.textContent = `ရမှတ်: ${quizCorrect} / 8`;
-    quizChip.setAttribute('data-status', quizCorrect >= 6 ? 'ok' : 'info');
-  }
-
-  // Scenarios
-  let scenCorrect = 0;
-  SCENARIOS.forEach((s, idx) => {
-    if (Number(appState.scenarioAnswers[idx]) === s.best) scenCorrect++;
-  });
-  const scenEl = document.getElementById('stat-scenarios');
-  const scenChip = document.getElementById('scenario-score-chip');
-  if (scenEl) scenEl.textContent = `${scenCorrect} / 4`;
-  if (scenChip) {
-    scenChip.textContent = `ဖြေရှင်းပြီး: ${scenCorrect} / 4`;
-    scenChip.setAttribute('data-status', scenCorrect === 4 ? 'ok' : 'info');
-  }
-
-  // Overall Readiness Meter (7 modules + 10 habits + 8 quiz + 4 scenarios = 29 points)
-  const totalPoints = modCount + habitCount + quizCorrect + scenCorrect;
-  const pct = Math.round((totalPoints / 29) * 100);
+  // Overall Readiness Meter (6 modules + 10 habits = 16 points)
+  const totalPoints = modCount + habitCount;
+  const pct = Math.round((totalPoints / 16) * 100);
   const fill = document.getElementById('readiness-fill');
   const pctChip = document.getElementById('readiness-pct-chip');
   const statusText = document.getElementById('readiness-status-text');
@@ -2602,27 +2176,19 @@ function initScrollSpy() {
 // Startup
 // =========================================================================
 
-async function initApp() {
+function initApp() {
   try {
-    if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
-      const saved = await window.notebookAppApi.getAppState();
-      if (saved) {
-        appState = sanitizeState(saved);
-      }
+    const savedRaw = localStorage.getItem(STORAGE_KEY);
+    if (savedRaw) {
+      appState = sanitizeState(JSON.parse(savedRaw));
     }
   } catch (err) {
-    // Fallback to initial empty state cleanly
+    // Fallback cleanly
   }
 
   renderHabits();
-  renderQuiz();
-  renderScenarios();
   updateAllMetrics();
   initScrollSpy();
-
-  if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
-    window.notebookAppApi.notifyAppReady();
-  }
 }
 
 document.addEventListener('DOMContentLoaded', initApp);
